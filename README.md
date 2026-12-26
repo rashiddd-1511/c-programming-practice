@@ -6,7 +6,7 @@ Compile: gcc -Wall student.c -o student
 
 Run: .\student
 
-## Marks.c
+## marks.c
 
 a menu driven program that adds student marks and then can print reportcard or grades or finding highest and lowest or resets the marks and for 3 subjects for a single student.
 
