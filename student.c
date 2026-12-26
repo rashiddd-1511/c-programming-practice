@@ -151,7 +151,7 @@ int main ()
                 else
                 {
                     marks[f1]=0;
-                    printf("Roll Number %d marks were deleted: \n",roll[f]);
+                    printf("Roll Number %d marks were deleted: \n",roll[f1]);
                 }
                 break;
             case 6:
